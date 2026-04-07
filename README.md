@@ -57,3 +57,48 @@ Based on the earliest and latest possible starts/finishes:
 3. **Holguras**:
    - Actividades en la ruta crítica (A, C, E, G, H, I) tienen **Holgura = 0**.
    - Actividad B: inicio temprano=2, fin temprano=7. Puede retrasarse para que D termine a la par de E.
+  
+
+
+# reporte del sprint — control de valor ganado (evm)
+
+## 1. contexto del proyecto
+- equipo: ___________________
+- sprint #: ______   período: ____ / ____
+- meta del sprint: __________________________________________________________
+
+## 2. resumen ejecutivo (al corte)
+- estado general: ☐ verde ☐ ámbar ☐ rojo — criterio: _________________________
+- principales riesgos/bloqueos: _____________________________________________
+- decisiones tomadas: _______________________________________________________
+
+## 3. métricas clave
+- BAC total: ________  |  PV: ________  |  EV: ________  |  AC: ________
+- SV = EV - PV: ________  |  CV = EV - AC: ________
+- SPI = EV/PV: ________  |  CPI = EV/AC: ________
+- EAC = BAC/CPI: ________  |  ETC = EAC - AC: ________
+
+> Fuente: archivo **Plantilla-EVM-Sprint.xlsx** (hojas *WBS*, *Costos*, *Métricas*).
+
+## 4. WBS y definición de hecho (DoD)
+- regla de ganancia por entregable: ☐ 0/100 ☐ 50/50 ☐ 20/80 ☐ por checklist
+- evidencia mínima de DoD por tipo:
+  - feature: código + pruebas + deploy a *staging* + validación funcional
+  - bug: caso reproducible + test + fix + verificación
+  - tech: tarea infra/config con validación funcional asociada
+
+## 5. gráficos sugeridos (opcional)
+- curva S (PV/EV/AC) al corte
+- burnup/burndown de historias o puntos
+
+## 6. enlaces de evidencia
+- repositorio: ______________________
+- ambiente staging/producción: ______________________
+- tablero (jira/linear/openproject): ______________________
+
+## 7. acuerdos para el siguiente sprint
+- mejoras de proceso: ______________________________________________________
+- cambios de alcance/prioridad: ____________________________________________
+
+---
+> complete primero la hoja **WBS** y la fecha de corte en **Costos**; luego lea la hoja **Métricas** para interpretar resultados.
